@@ -26,7 +26,7 @@
 :bookmark_tabs: Error Correction
 </summary>
 <ul>
-<li> <a href='https://github.com/heejung-gjt/Neo-News/wiki/%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%EC%8B%9C-jupyter-notebook-%EB%94%B0%EB%A1%9C-install%ED%95%98%EC%97%AC-%EC%82%AC%EC%9A%A9'>가상환경안에서의 jupyter</a></li>   
+<li> <https://github.com/heejung-gjt/Neo-News/wiki/%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%EC%8B%9C-jupyter-notebook-%EB%94%B0%EB%A1%9C-install%ED%95%98%EC%97%AC-%EC%82%AC%EC%9A%A9'>가상환경안에서의 jupyter</a></li>   
 </ul>
 
 </details>
