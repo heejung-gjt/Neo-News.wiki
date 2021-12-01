@@ -5,8 +5,8 @@
 :bookmark_tabs:  Refactor
 </summary>
 <ul>
-<li> <a href='https://github.com/Neo-News/Neo-News/wiki/Send-Email-Logic-Refactor'>이메일 인증과 재인증</a></li>
-<li> <a href='https://github.com/Neo-News/Neo-News/wiki/Find-Password-Logic-Refactor'>비밀번호 찾기</a></li>
+<li> <a href='https://github.com/heejung-gjt/Neo-News/wiki/Send-Email-Logic-Refactor'>이메일 인증과 재인증</a></li>
+<li> <a href='https://github.com/heejung-gjt/Neo-News/wiki/Find-Password-Logic-Refactor'>비밀번호 찾기</a></li>
 </ul>
 </details>
 
@@ -15,8 +15,8 @@
 :bookmark_tabs: Tech
 </summary>
 <ul>
-<li> <a href='https://github.com/Neo-News/Neo-News/wiki/Celery%EC%99%80-Beat-%EA%B0%9C%EB%B0%9C%EC%9A%A9%EA%B3%BC-%EB%B0%B0%ED%8F%AC%EC%9A%A9'>celery와 beat</a></li>
-<li> <a href='https://github.com/Neo-News/Neo-News/wiki/scrapping'>scrapping</a></li>
+<li> <a href='https://github.com/heejung-gjt/Neo-News/wiki/Celery%EC%99%80-Beat-%EA%B0%9C%EB%B0%9C%EC%9A%A9%EA%B3%BC-%EB%B0%B0%ED%8F%AC%EC%9A%A9'>celery와 beat</a></li>
+<li> <a href='https://github.com/heejung-gjt/Neo-News/wiki/scrapping'>scrapping</a></li>
 
 </ul>
 </details>
@@ -32,5 +32,5 @@
 </details>
 
 <h2>History</h2>
-<a href='https://github.com/Neo-News/Neo-News/wiki/v1.0'>v1.0</a>
+<a href='https://github.com/heejung-gjt/Neo-News/wiki/v1.0'>v1.0</a>
  <br>
